@@ -1,0 +1,8 @@
+spring:
+  ai:
+    dashscope:
+      api-key: sk-6d42673d0c264105bbd74d21e19ec969
+      chat:
+        options:
+          model: qwen-plus
+          temperature: 0.7
